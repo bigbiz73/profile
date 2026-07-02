@@ -9,7 +9,7 @@
 - Email : bigbiz851@gmail.com
 <img src="./profile.jpg" width="300>
 
-# Things I like
+## Things I like
 - Travel
 - Car Camping
 - Cooking
