@@ -6,7 +6,7 @@
 - Gender : Male
 - Nation : South Korea of Republic
 - City : Seoul
-- Email : bigbiz851@gmail.com
+- Email : bigbiz851@gmail.com<br>
 ![bigbiz](./profile.png)
 
 ## Things I like
