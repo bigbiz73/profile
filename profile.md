@@ -7,7 +7,7 @@
 - Nation : South Korea of Republic
 - City : Seoul
 - Email : bigbiz851@gmail.com
-![]("./profile.png")
+![bigbiz]("./profile.png")
 
 ## Things I like
 - Travel
